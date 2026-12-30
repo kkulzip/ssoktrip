@@ -6,6 +6,8 @@
 
   var DATA_URL = 'data/stays.json';
   var ALL = '전체';
+  // 쿠팡 파트너스 대가성 문구 (예약 링크가 붙은 카드의 버튼 바로 아래에 표시)
+  var DISCLOSURE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
 
   var state = {
     stays: [],
@@ -194,8 +196,9 @@
 
     var hasUrl = typeof stay.url === 'string' && stay.url.trim() !== '';
     var button = hasUrl
-      ? '<a class="stay-btn" href="' + esc(stay.url) + '" target="_blank" rel="noopener sponsored">' +
-          esc(stay.url_label || '예약하러 가기') + iconArrow() + '</a>'
+      ? '<a class="stay-btn" href="' + esc(stay.url) + '" target="_blank" rel="noopener noreferrer sponsored">' +
+          esc(stay.url_label || '예약하러 가기') + iconArrow() + '</a>' +
+          '<p class="stay-disclosure">' + DISCLOSURE + '</p>'
       : '<button type="button" class="stay-btn is-pending" data-pending="1">' +
           '예약 링크 준비 중 (곧 오픈)' + iconClock() + '</button>';
 

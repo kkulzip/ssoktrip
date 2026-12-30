@@ -410,6 +410,17 @@ a.stay-btn:hover { background: var(--sage-deep); }
 }
 .stay-btn.is-pending:hover { background: #EFE1D1; }
 
+/* 대가성 문구 (예약 버튼 바로 아래) */
+.stay-disclosure {
+  margin: 10px 2px 0;
+  font-size: 11.5px;
+  line-height: 1.55;
+  letter-spacing: -.005em;
+  text-align: center;
+  color: var(--ink-faint);
+  word-break: keep-all;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .stay-card.enter { animation: rise .42s cubic-bezier(.2, .7, .2, 1) both; }
   @keyframes rise {
