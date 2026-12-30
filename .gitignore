@@ -1,0 +1,5 @@
+# 검수용 파일 (사이트 배포에는 필요 없음)
+preview-*.png
+.check*.py
+.check-report.json
+.DS_Store
