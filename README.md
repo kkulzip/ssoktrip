@@ -6,6 +6,7 @@
 - 공개 주소: **https://kkulzip.github.io/ssoktrip/**
 - 저장소: `kkulzip/ssoktrip` (public)
 - 인스타: https://www.instagram.com/ssok.trip/
+- 등록 현황: `02` 원형 히노끼탕 독채(예약 링크 연결) · `01` 바다 앞 네모 풀빌라(예약 링크 연결) — 새 번호가 맨 위
 
 ## 파일 구성
 
